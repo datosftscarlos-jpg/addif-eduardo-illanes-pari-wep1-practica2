@@ -1,0 +1,111 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #050a22;
+  color: #f0f0f0;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #0d1a50de;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+}
+.foto {
+  width: 42px;
+  height: 42px;
+  border-radius: 100%;
+  object-fit: cover;
+  display: block;
+}
+.supp {
+  color: #000000;
+  font-size: 24px;
+}
+
+.menusup a {
+  color: #cfcfcf;
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+.menusup a:hover {
+  color: white;
+}
+
+.acciones {
+  display: flex;
+  gap: 10px;
+}
+
+.boton-cv,
+.boton-usuario {
+  background-color: #071122;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.boton-cv {
+  text-decoration: none;
+}
+
+main {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+h2 {
+  color: white;
+  margin-top: 25px;
+}
+
+.ruta {
+  color: #fdfeff;
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+.info-trabajo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.boton-aplicar {
+  background-color: #000000;
+  color: white;
+  text-decoration: none;
+  padding: 10px 18px;
+  border-radius: 5px;
+}
+
+.boton-aplicar:hover {
+  background-color: #27314b;
+}
+
+.descripcion {
+  background-color: #001572;
+  padding: 25px;
+  border-radius: 8px;
+}
+
+ul {
+  margin-top: 10px;
+  margin-left: 25px;
+}
+
+li {
+  color: #cccccc;
+  margin-bottom: 8px;
+}
+
+p {
+  color: #cccccc;
+  line-height: 1.6;
+}

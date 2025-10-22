@@ -1,0 +1,173 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #000000;
+  color: #eaeaea;
+  min-height: 100vh;
+}
+
+.pan {
+  background-color: #1d2057;
+  padding: 15px 40px;
+}
+
+.huevo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.queso {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.lechuga {
+  font-size: 1.3rem;
+  color: #ffffff;
+}
+
+.tomate {
+  display: flex;
+  gap: 20px;
+}
+
+.tomate a {
+  color: #cfcfcf;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.tomate a:hover {
+  color: #00bfff;
+}
+
+.carne {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.papa {
+  background-color: #007bff;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: bold;
+  transition: background 0.2s;
+}
+
+.papa:hover {
+  background-color: #112b49;
+}
+
+.sal {
+  color: #fff;
+  font-size: 1rem;
+}
+
+.huevo-frito {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #011820;
+}
+
+.taza {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 180px;
+}
+
+.plato {
+  background-color: rgba(12, 22, 160, 0.6);
+  padding: 70px;
+  text-align: center;
+  width: 380px;
+}
+
+.bienvenida h2 {
+  color: #fafafa;
+  margin-bottom: 10px;
+}
+
+.bienvenida p {
+  font-size: 0.9rem;
+  color: #ccc;
+  margin-bottom: 20px;
+}
+
+.papas {
+  display: flex;
+  align-items: center;
+  background-color: #111;
+  margin-bottom: 15px;
+  border-radius: 5px;
+  padding: 8px 10px;
+}
+
+.papas input {
+  background: none;
+  border: none;
+  outline: none;
+  color: white;
+  flex: 1;
+  font-size: 0.9rem;
+  margin-left: 8px;
+}
+
+.leche {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.8rem;
+  color: #ccc;
+  margin-bottom: 20px;
+}
+
+.leche a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.azucar {
+  display: block;
+  background-color: #061b31;
+  color: white;
+  padding: 10px 0;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.2s;
+}
+
+.azucar:hover {
+  background-color: #005fcc;
+}
+
+.fideo {
+  margin: 20px 0;
+  color: #aaa;
+  font-size: 0.8rem;
+}
+
+.pollo {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.pollo a {
+  color: #00bfff;
+  font-size: 0.9rem;
+  text-decoration: none;
+}
